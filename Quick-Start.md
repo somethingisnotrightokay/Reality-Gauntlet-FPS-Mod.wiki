@@ -8,7 +8,7 @@
 
 ## The Short Version
 
-1. **Install the mod** → [Installation Guide](02-installation)
+1. **Install the mod**
 2. **Launch Minecraft** — Reality Gauntlet detects your hardware and picks a preset automatically
 3. **Play** — the mod handles everything else
 
