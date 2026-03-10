@@ -1,4 +1,4 @@
- #🟣 Reality Gauntlet Wiki
+# 🟣 Reality Gauntlet Wiki
 
 > *Seven Crystals. One Engine. Infinite FPS.*
 
